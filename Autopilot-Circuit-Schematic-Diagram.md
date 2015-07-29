@@ -1,0 +1,1 @@
+![Autopilot circuit schematic diagram](https://github.com/pavelbobov/raider1/blob/master/images/The%20Autopilot%20Electric.jpg)
