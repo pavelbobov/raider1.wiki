@@ -38,7 +38,7 @@
 <td></td>
 </tr>
 <tr>
-<td>9 RPM/Min Dc Worm Reduction Box Geared Motor</td>
+<td>5 RPM/Min Dc Worm Reduction Box Geared Motor</td>
 <td>5.2" x 3.2" x 2"</td>
 <td>5V, &gt; 20mA, &gt; 100mW</td>
 <td></td>
