@@ -67,7 +67,7 @@ Gyroscope could be used to measure deviation from the previously fixed direction
 
 ###9 DoF Sensor Fusion
 
-Probably the most reliable reference is using an orientation filter that computes a single estimate of orientation relative to the earth frame defined by gravity and magnetic field through the optimal fusion of gyroscope, accelerometer and magnetometer measurements. (see [Affordable-9-DoF-Sensor-Fusion](https://github.com/kriswiner/MPU-6050/wiki/Affordable-9-DoF-Sensor-Fusion), and [Madgwick Internal Report](http://www.x-io.co.uk/res/doc/madgwick_internal_report.pdf)). Though this approach is relatively algoritmically complex (hard to fit into 32KB Arduino UNO memory).
+Probably the most reliable reference is using an orientation filter that computes a single estimate of orientation relative to the earth frame defined by gravity and magnetic field through the optimal fusion of gyroscope, accelerometer and magnetometer measurements (see [Affordable-9-DoF-Sensor-Fusion](https://github.com/kriswiner/MPU-6050/wiki/Affordable-9-DoF-Sensor-Fusion), and [Madgwick Internal Report](http://www.x-io.co.uk/res/doc/madgwick_internal_report.pdf)). Though this approach is relatively algoritmically complex (hard to fit into 32KB Arduino UNO memory).
 
 ##Conclusion
 ...
