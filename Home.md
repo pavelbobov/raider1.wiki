@@ -4,4 +4,4 @@ Welcome to the raider1 wiki!
 
 [[Autopilot Circuit Schematic Diagram]]
 
-[[setting The Course And Staying On The Course]]
+[[Setting The Course And Staying On The Course]]
