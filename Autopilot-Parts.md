@@ -50,13 +50,7 @@
 <td></td>
 </tr>
 <tr>
-<td>Multi-Turn Rotation Sensor</td>
-<td></td>
-<td></td>
-<td></td>
-</tr>
-<tr>
-<td>Rotation Sensor</td>
+<td><a href="https://www.bourns.com/pdfs/3590.pdf">Multi-Turn Rotation Sensor BOURNS 3590S-2-103L</a> x 2</td>
 <td></td>
 <td></td>
 <td></td>
