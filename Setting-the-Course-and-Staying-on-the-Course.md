@@ -1,6 +1,6 @@
 #Setting the Course and Staying on the Course
 
-In our unmanned ship autopilot will perform all the functions of the skipper. In general, its responsibilities are getting the ship to the destination in the safest and fastest way. In particular, the main functions of the autopilot are guidance, navigation, and controll that is setting the course and staying on the course by reading data from different sensors and controlling the rudder and the main sail.  
+In our unmanned ship autopilot will perform all the functions of the skipper. In general, its responsibilities are getting the ship to the destination in the safest and fastest way. In particular, the main functions of the autopilot are guidance, navigation, and control - that is setting the course and staying on the course by reading data from different sensors and controlling the rudder and the main sail.  
 
 ##Setting the Course 
 
