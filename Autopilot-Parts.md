@@ -32,7 +32,7 @@
 <td></td>
 </tr>
 <tr>
-<td><a href="https://www.sparkfun.com/products/8942">Wind Vane</a></td>
+<td><a href="http://store.lacrossetechnology.com/tx23u">TX23U Wind Sensor</a></td>
 <td></td>
 <td></td>
 <td></td>
