@@ -81,6 +81,7 @@ Also wind direction obtained from wind wane sensor could be fused with gyroscope
 
 Navigation processor calculates attitude, velocity and position by fusion of data from GPS, IMU, and magnetometer.
 
+##The Pilot Architecture
 ![The Pilot Architecture](/pavelbobov/raider1/blob/master/images/The Pilot Architecture.jpg)
-##Conclusion
+
 ...
