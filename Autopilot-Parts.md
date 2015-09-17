@@ -80,6 +80,12 @@
 <td></td>
 </tr>
 <tr>
+<td>Solar Charge Controller CMP12</td>
+<td></td>
+<td>12V</td>
+<td></td>
+</tr>
+<tr>
 <td><a href="http://www.findmespot.com/en/index.php?cid=128">SPOT Trace</a>&nbsp;or two-way <a href="http://www.rock7mobile.com/products-rockblock">RockBLOCK</a></td>
 <td>2.69" x 2.02" x 1", 4oz</td>
 <td>5V (USB)</td>
