@@ -41,16 +41,6 @@ GPS is required to set the course, but it is not a perfect tool to measure devia
 
 GPS chipset MTK3339 (22 satellites/66 channels) https://www.adafruit.com/products/790
 
-###Wind Vane
-
-This research refers to wind vane from weather meter [SEN-08942](https://www.sparkfun.com/products/8942).
-
-Wind vane is will be used to avoid no-go zone during setting the course and to adjust the main sail to the current point of sail. 
-
-The wind vane reports wind direction as a voltage which is produced by the combination of resistors inside the sensor. The vane’s magnet may close two switches at once, allowing up to 16 different positions to be indicated (so the max precision of the wind vane is 22.5 degrees). The wind vane is placed on top of the mast. Heeling and swinging of the boat will cause wind vane's pointer turning and swinging, which will also significantly affect the sensor's precision. 
-
-Wind vane could be used as a reference to stay on the course (sailing by the wind) however low precision of the sensor makes it a questionable option. Probably, points of sail where precise positions of the sail to the wind (such as close-haul) should also be avoided (the no-go zone could be extended to account for precision of the wind direction measurements). 
-
 ###Magnetometer
 
 Motion tracking chips such as MPU-9150 and MPU-9250 include 9-axes magnetometer, accelerometer, and gyroscope. MPU-9150 chip combines MPU-6050 gyroscope-accelerometer and [AK8975 magnetometer](http://www.akm.com/akm/en/product/datasheet1/?partno=AK8975).
@@ -67,9 +57,30 @@ Just like compass, magnetometer can be used to find direction to the magnetic no
 
 Gyroscope could be used to measure deviation from the previously fixed direction. The trick is to get the fix right, which is not easy when the boat is swinging. Significant errors in the direction fix will cause significant deviation from the course. Another problem with MEMS gyroscopes is that they drift for about 2 degrees per minute.
 
-###9 DoF Sensor Fusion
+###Wind Vane
+
+This research refers to wind vane from weather meter [SEN-08942](https://www.sparkfun.com/products/8942).
+
+Wind vane is will be used to avoid no-go zone during setting the course and to adjust the main sail to the current point of sail. 
+
+The wind vane reports wind direction as a voltage which is produced by the combination of resistors inside the sensor. The vane’s magnet may close two switches at once, allowing up to 16 different positions to be indicated (so the max precision of the wind vane is 22.5 degrees). The wind vane is placed on top of the mast. Heeling and swinging of the boat will cause wind vane's pointer turning and swinging, which will also significantly affect the sensor's precision. 
+
+Wind vane could be used as a reference to stay on the course (sailing by the wind) however low precision of the sensor makes it a questionable option. Probably, points of sail where precise positions of the sail to the wind (such as close-haul) should also be avoided (the no-go zone could be extended to account for precision of the wind direction measurements). 
+
+### Tack Sensor
+
+Used to determine if the boom on port or starboard side.
+
+###Sensor Fusion
 
 Probably the most reliable reference is using an orientation filter that computes a single estimate of orientation relative to the earth frame defined by gravity and magnetic field through the optimal fusion of gyroscope, accelerometer and magnetometer measurements (see [Affordable-9-DoF-Sensor-Fusion](https://github.com/kriswiner/MPU-6050/wiki/Affordable-9-DoF-Sensor-Fusion), and [Madgwick Internal Report](http://www.x-io.co.uk/res/doc/madgwick_internal_report.pdf)). Though this approach is relatively algorithmically complex (hard to fit into 32KB Arduino UNO memory).
 
+Also wind direction obtained from wind wane sensor could be fused with gyroscope data to correct errors caused by rocking of the boat. 
+
+## Navigation Processor
+
+Navigation processor calculates attitude, velocity and position by fusion of data from GPS, IMU, and magnetometer.
+
+![The Pilot Architecture](/pavelbobov/raider1/blob/master/images/The Pilot Architecture.jpg)
 ##Conclusion
 ...
