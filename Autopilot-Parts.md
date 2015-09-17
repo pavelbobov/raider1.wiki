@@ -26,7 +26,7 @@
 <td></td>
 </tr>
 <tr>
-<td><a href="http://playground.arduino.cc/Main/MPU-9150">MPU-9150 Accelerometer + Gyro + Magnetometer (compass)</a></td>
+<td><a href="http://store.invensense.com/ProductDetail/MPU9250-InvenSense-Inc/487537/">MPU-9250 Accelerometer + Gyro + Magnetometer (compass)</a></td>
 <td>1.5" x 1" x 0.2"</td>
 <td>3.3-5V, &lt; 1mA, &lt; 5mW</td>
 <td></td>
