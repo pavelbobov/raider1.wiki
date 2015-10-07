@@ -27,7 +27,7 @@ While setting the course could be done once a minute or less frequent and higher
 
 ##Sensors
 
-To set the course and stay on the course the autopilot could use such sensors as GPS, wind vane, magnetometer, and gyroscope.
+To set the course and stay on the course the autopilot could use such sensors as GPS, wind vane, magnetometer, gyroscope, and accelerometer.
 
 ###GPS
 
@@ -39,21 +39,15 @@ GPS provides such navigation data as:
 
 GPS is required to set the course, but it is not a perfect tool to measure deviation from the course. The typical GPS uncertainty is about 3 meters. For example, for a stationary GPS, speed over the ground varies from 0 to 0.5 knots and track angle is just a random number from 0 to 360. To get relatively accurate measurement of the true course, the boat will have to move about 30 meters or more, which might take a slow boat a relatively long time. 
 
-GPS chipset MTK3339 (22 satellites/66 channels) https://www.adafruit.com/products/790
-
 ###Magnetometer
 
-Motion tracking chips such as MPU-9150 and MPU-9250 include 9-axes magnetometer, accelerometer, and gyroscope. MPU-9150 chip combines MPU-6050 gyroscope-accelerometer and [AK8975 magnetometer](http://www.akm.com/akm/en/product/datasheet1/?partno=AK8975).
-
-Magnetometer chips require calibration to correct their non-ideal response surfaces (see [Simple-and-Effective-Magnetometer-Calibration](https://github.com/kriswiner/MPU-6050/wiki/Simple-and-Effective-Magnetometer-Calibration)). 
-
-After calibration, for stationary magnetometer the direction to magnetic north fluctuates about 3 degrees around the magnetic north direction. 
+Motion tracking MEMS chips include 9-axes magnetometer, accelerometer, and gyroscope. Magnetometer require calibration to correct their non-ideal response surfaces. After calibration, for stationary magnetometer the direction to magnetic north fluctuates about 3 degrees around the magnetic north direction. 
 
 Just like compass, magnetometer can be used to find direction to the magnetic north. Knowing magnetic declination is required to calculate the direction to the true north. Though magnetic variation is included in the minimum recommended NMEA sentence (RMC), not all GPS chips calculate magnetic declination.  Magnetic declination could be calculated with relatively high precision (0.5 degrees) using a hairy [IGRF formula](http://www.ngdc.noaa.gov/IAGA/vmod/igrf.html). But the formula and all the required coefficients will probably not fit into 32KB of Arduino UNO.
 
 ###Gyroscope
 
-“Vibratory MEMS rate gyroscopes detect rotation about the X-, Y-, and Z- Axes. When the gyros are rotated about any of the sense axes, the Coriolis Effect causes a vibration that is detected by a capacitive pickoff. The resulting signal is amplified, demodulated, and filtered to produce a voltage that is proportional to the angular rate.”
+“Vibratory MEMS rate gyroscopes detect rotation about the X, Y, and Z Axes. When the gyros are rotated about any of the sense axes, the Coriolis Effect causes a vibration that is detected by a capacitive pickoff. The resulting signal is amplified, demodulated, and filtered to produce a voltage that is proportional to the angular rate.”
 
 Gyroscope could be used to measure deviation from the previously fixed direction. The trick is to get the fix right, which is not easy when the boat is swinging. Significant errors in the direction fix will cause significant deviation from the course. Another problem with MEMS gyroscopes is that they drift for about 2 degrees per minute.
 
@@ -73,7 +67,7 @@ Used to determine if the boom on port or starboard side.
 
 ###Sensor Fusion
 
-Probably the most reliable reference is using an orientation filter that computes a single estimate of orientation relative to the earth frame defined by gravity and magnetic field through the optimal fusion of gyroscope, accelerometer and magnetometer measurements (see [Affordable-9-DoF-Sensor-Fusion](https://github.com/kriswiner/MPU-6050/wiki/Affordable-9-DoF-Sensor-Fusion), and [Madgwick Internal Report](http://www.x-io.co.uk/res/doc/madgwick_internal_report.pdf)). Though this approach is relatively algorithmically complex (hard to fit into 32KB Arduino UNO memory).
+Probably the most reliable reference is using an orientation filter that computes a single estimate of orientation relative to the earth frame defined by gravity and magnetic field through the optimal fusion of gyroscope, accelerometer and magnetometer measurements (see [Madgwick Internal Report](http://www.x-io.co.uk/res/doc/madgwick_internal_report.pdf)). Though this approach is relatively algorithmically complex.
 
 Also wind direction obtained from wind wane sensor could be fused with gyroscope data to correct errors caused by rocking of the boat. 
 
